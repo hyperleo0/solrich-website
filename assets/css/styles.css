@@ -395,28 +395,34 @@ ul { margin: 0; }
 .hero-title {
   font-family: var(--serif);
   font-weight: 400;
+  margin: 0 0 28px;
+  color: #fbf9f4;
+  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.35);
+}
+.hero-word {
+  display: block;
   font-size: clamp(3.4rem, 10.5vw, 8.4rem);
   line-height: 0.92;
   letter-spacing: 0.14em;
   text-indent: 0.14em;
-  margin: 0 0 30px;
-  color: #fbf9f4;
-  text-shadow: 0 2px 40px rgba(0, 0, 0, 0.35);
 }
 .hero-rule {
+  display: block;
   width: 58px;
   height: 1px;
   background: var(--gold-lift);
-  margin: 0 auto 30px;
+  margin: 30px auto;
   opacity: 0.85;
 }
 .hero-sub {
+  display: block;
   font-family: var(--serif);
   font-size: clamp(1.05rem, 1.9vw, 1.5rem);
+  font-weight: 400;
   letter-spacing: 0.06em;
   color: rgba(251, 249, 244, 0.92);
   max-width: 46ch;
-  margin: 0 auto 26px;
+  margin: 0 auto;
   line-height: 1.5;
 }
 .hero-lede {
@@ -1385,7 +1391,7 @@ html[lang="ko"] h1, html[lang="ko"] h2, html[lang="ko"] h3, html[lang="ko"] h4 {
   line-height: 1.4;
   letter-spacing: -0.02em;
 }
-html[lang="ko"] .hero-title {
+html[lang="ko"] .hero-word {
   font-family: var(--serif);
   letter-spacing: 0.12em;
   text-indent: 0.12em;
@@ -1553,7 +1559,7 @@ html[lang="ko"] .facts-card dt { letter-spacing: 0.04em; }
   .brand-name { font-size: 1.1rem; }
   .brand-sub { display: none; }
   .hero { padding-top: calc(var(--header-h) + 56px); }
-  .hero-title { letter-spacing: 0.1em; text-indent: 0.1em; }
+  .hero-word { letter-spacing: 0.1em; text-indent: 0.1em; }
   .hero-sub { font-size: 1rem; }
   .hero-lede { font-size: 0.92rem; }
   .hero-actions { flex-direction: column; align-items: stretch; }
