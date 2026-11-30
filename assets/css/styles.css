@@ -807,7 +807,10 @@ section[id] { scroll-margin-top: 84px; }
   line-height: 1.5;
 }
 
-.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; scrollbar-color: rgba(148, 178, 216, 0.32) transparent; }
+.table-scroll::-webkit-scrollbar { height: 8px; }
+.table-scroll::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); border-radius: 99px; }
+.table-scroll::-webkit-scrollbar-thumb { background: rgba(148, 178, 216, 0.32); border-radius: 99px; }
 table { width: 100%; border-collapse: collapse; font-size: 0.78rem; min-width: 460px; }
 th {
   text-align: left;
