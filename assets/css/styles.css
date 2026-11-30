@@ -39,6 +39,8 @@ body {
   color: var(--text);
   font-size: 16px;
   line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
@@ -162,6 +164,13 @@ p { margin: 0; }
   align-items: center;
   gap: 12px;
   margin-left: auto;
+}
+
+.btn-header {
+  padding: 9px 16px;
+  font-size: 0.83rem;
+  border-radius: 9px;
+  box-shadow: none;
 }
 
 .lang-toggle {
@@ -471,6 +480,7 @@ p { margin: 0; }
 .metric-label { font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
 
 /* ---------- sections ---------- */
+section[id] { scroll-margin-top: 84px; }
 .section { padding: 96px 0; }
 .section-alt {
   border-top: 1px solid var(--line-soft);
@@ -1046,6 +1056,24 @@ td.pos { color: var(--em); }
 .legal-entity { color: var(--muted); font-weight: 600; font-size: 0.8rem; }
 .copyright { margin-top: 12px; color: #55647c; }
 
+/* ---------- Korean typography ---------- */
+html[lang="ko"] h1 {
+  font-size: clamp(1.85rem, 3.4vw, 2.9rem);
+  line-height: 1.28;
+  letter-spacing: -0.03em;
+}
+html[lang="ko"] h2 { line-height: 1.32; letter-spacing: -0.03em; }
+html[lang="ko"] h3, html[lang="ko"] h4 { letter-spacing: -0.02em; line-height: 1.38; }
+html[lang="ko"] .eyebrow {
+  letter-spacing: 0.04em;
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+html[lang="ko"] .lede { line-height: 1.78; }
+html[lang="ko"] .card > p,
+html[lang="ko"] .card-list li,
+html[lang="ko"] .checklist li { line-height: 1.7; }
+
 /* ---------- legal pages ---------- */
 .legal-page { padding: 64px 0 80px; }
 .legal-page h1 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin-bottom: 8px; }
@@ -1059,6 +1087,7 @@ td.pos { color: var(--em); }
 /* ---------- responsive ---------- */
 @media (max-width: 1040px) {
   .hero-grid { grid-template-columns: 1fr; gap: 44px; }
+  .btn-header { display: none; }
   .hero-panel { max-width: 520px; }
   .hero { padding-top: 56px; }
   .cards { grid-template-columns: 1fr; }
@@ -1088,6 +1117,7 @@ td.pos { color: var(--em); }
   .nav .nav-cta { display: block; color: var(--em); border-bottom: 0; padding-top: 14px; }
   .nav-toggle { display: block; }
   .header-tools { margin-left: auto; }
+  .btn-header { display: none; }
   .metrics-grid { grid-template-columns: 1fr 1fr; }
   .kpi-row { grid-template-columns: 1fr 1fr; }
   .dash-grid { grid-template-columns: 1fr; }

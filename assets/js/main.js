@@ -16,6 +16,7 @@
     "nav.preview": "미리보기",
     "nav.company": "회사 소개",
     "nav.cta": "얼리 액세스 신청",
+    "nav.ctaShort": "얼리 액세스 신청",
 
     "hero.eyebrow": "얼리 액세스 · 한국 데이터 기반, 글로벌 자본을 위해 설계",
     "hero.title": "자산을 평가하고, 수익을 계산하고, 포트폴리오를 운영하세요.",
