@@ -166,12 +166,13 @@ p { margin: 0; }
   margin-left: auto;
 }
 
-.btn-header {
+.btn.btn-header {
   padding: 9px 15px;
   font-size: 0.81rem;
   border-radius: 9px;
   box-shadow: none;
 }
+.btn.btn-header:hover { box-shadow: none; transform: none; }
 
 .lang-toggle {
   display: inline-flex;
