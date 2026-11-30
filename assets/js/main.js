@@ -152,7 +152,7 @@
     "prev.p.k2": "월 순현금흐름",
     "prev.p.n2": "12개월 평균",
     "prev.p.k3": "공실률",
-    "prev.p.n3": "14개 호실 기준",
+    "prev.p.n3": "<b class=\"num\">14</b>개 호실 기준",
     "prev.p.k4": "원리금 상환 비중",
     "prev.p.n4": "총 임대료 대비",
     "prev.p.ch": "최근 12개월 현금흐름",
@@ -295,7 +295,7 @@
       email: "올바른 이메일 주소를 입력해 주십시오.",
       ok: function (n, c, e) {
         return n + "님, 신청이 접수되었습니다. " + c +
-          "의 얼리 액세스 요청이 등록되었으며, 다음 자리가 열리는 대로 " + e + "로 안내드리겠습니다.";
+          "의 얼리 액세스 요청이 등록되었으며, 다음 자리가 열리는 대로 " + e + " 주소로 안내드리겠습니다.";
       },
       ref: "접수번호: "
     }
@@ -357,6 +357,13 @@
     });
     var langGroup = $(".lang-toggle");
     if (langGroup) langGroup.setAttribute("aria-label", LANG_LABEL[lang]);
+
+    var primaryNav = $("#primary-nav");
+    if (primaryNav) primaryNav.setAttribute("aria-label", lang === "ko" ? "주 메뉴" : "Primary");
+    var sideNav = $(".side-nav");
+    if (sideNav) sideNav.setAttribute("aria-label", lang === "ko" ? "워크스페이스 화면" : "Workspace views");
+    var dashTabs = $(".dash-tabs");
+    if (dashTabs) dashTabs.setAttribute("aria-label", lang === "ko" ? "워크스페이스 화면" : "Workspace views");
 
     // mobile nav button label follows the current language
     var navToggle = $("#nav-toggle");
