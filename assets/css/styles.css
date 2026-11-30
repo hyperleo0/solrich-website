@@ -1410,6 +1410,25 @@ html[lang="ko"] .expertise h3 { max-width: none; }
 html[lang="ko"] .insight h3 { max-width: none; }
 html[lang="ko"] .facts-card dt { letter-spacing: 0.04em; }
 
+/* secondary navigation on policy pages */
+.nav-utility {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-left: auto;
+}
+.nav-utility a {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.78;
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+}
+.nav-utility a:hover { opacity: 1; border-bottom-color: currentColor; }
+
 /* ---------- legal pages ---------- */
 .page-legal { background: var(--ivory); }
 .page-legal .site-header {
@@ -1419,7 +1438,7 @@ html[lang="ko"] .facts-card dt { letter-spacing: 0.04em; }
   border-bottom-color: var(--line);
 }
 .page-legal .lang-btn.is-active { color: var(--gold); }
-.legal-page { padding: calc(72px) 0 96px; }
+.legal-page { padding: 72px 0 96px; }
 .legal-body { max-width: 800px; margin: 0 auto; }
 .legal-body h1 {
   font-size: clamp(2rem, 3.4vw, 2.9rem);
@@ -1577,6 +1596,8 @@ html[lang="ko"] .facts-card dt { letter-spacing: 0.04em; }
   .form-card { padding: 30px 24px; }
   .footer-cols { grid-template-columns: 1fr 1fr; }
   .legal-page { padding-top: 44px; }
+  .nav-utility { gap: 18px; }
+  .nav-utility a:last-child { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
