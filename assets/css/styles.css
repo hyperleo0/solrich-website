@@ -341,7 +341,7 @@ ul { margin: 0; }
   min-height: 100vh;
   display: flex;
   align-items: stretch;
-  padding: calc(var(--header-h) + 84px) 0 0;
+  padding: calc(var(--header-h) + 64px) 0 42px;
   background: var(--ink);
   color: var(--on-dark);
   overflow: hidden;
@@ -441,7 +441,7 @@ ul { margin: 0; }
   margin: 40px 0 0;
 }
 .hero-facts div {
-  padding: 26px 0 30px;
+  padding: 24px 0 0;
   text-align: center;
 }
 .hero-facts div + div { border-left: 1px solid var(--line-dark); }
@@ -1552,7 +1552,7 @@ html[lang="ko"] .facts-card dt { letter-spacing: 0.04em; }
   .section-head { margin-bottom: 42px; }
   .brand-name { font-size: 1.1rem; }
   .brand-sub { display: none; }
-  .hero { padding-top: calc(var(--header-h) + 70px); }
+  .hero { padding-top: calc(var(--header-h) + 56px); }
   .hero-title { letter-spacing: 0.1em; text-indent: 0.1em; }
   .hero-sub { font-size: 1rem; }
   .hero-lede { font-size: 0.92rem; }
